@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transporte Escolar Chino y Nacho</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <div class="escena">
+    <div class="cielo"></div>
+    <div class="sol"></div>
+
+    <div class="nube nube-1"></div>
+    <div class="nube nube-2"></div>
+
+    <div class="escuela">
+      <div class="techo-escuela"></div>
+      <div class="edificio-escuela">
+        <div class="cartel-escuela">ESCUELA</div>
+        <div class="ventanas-escuela">
+          <div class="ventana-escuela"></div>
+          <div class="ventana-escuela"></div>
+          <div class="ventana-escuela"></div>
+        </div>
+        <div class="puerta-escuela"></div>
+      </div>
+    </div>
+
+    <div class="arbol arbol-1">
+      <div class="copa"></div>
+      <div class="tronco"></div>
+    </div>
+    <div class="arbol arbol-2">
+      <div class="copa"></div>
+      <div class="tronco"></div>
+    </div>
+
+    <div class="cesped"></div>
+    <div class="carretera">
+      <div class="lineas-carretera"></div>
+    </div>
+
+    <div class="carril-bus">
+      <div class="bus">
+        <div class="letrero-bus">ESCOLAR</div>
+        <div class="ventanas-bus">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+        <div class="frente-bus"></div>
+        <div class="faro-bus"></div>
+        <div class="texto-bus">BUS ESCOLAR</div>
+        <div class="rueda rueda-izquierda"></div>
+        <div class="rueda rueda-derecha"></div>
+      </div>
+    </div>
+  </div>
+
+  <main class="contenedor-acceso">
+    <div class="logo-marca">🚌</div>
+
+    <div class="marca">
+      <span>TRANSPORTE ESCOLAR</span>
+      <h1>CHINO Y NACHO</h1>
+      <p>Seguridad y confianza en cada viaje</p>
+    </div>
+
+    <div class="separador"></div>
+
+    <h2>¡Bienvenido!</h2>
+    <p class="descripcion">
+      Ingresa para acceder al panel informativo de transporte escolar.
+    </p>
+
+    <form id="formulario-acceso" action="dashboard.html" method="get">
+      <div class="campo">
+        <label for="usuario">USUARIO</label>
+        <input
+          type="text"
+          id="usuario"
+          name="usuario"
+          placeholder="Ingresa tu usuario"
+          required
+        >
+      </div>
+
+      <div class="campo">
+        <label for="contrasena">CONTRASEÑA</label>
+        <div class="caja-contrasena">
+          <input
+            type="password"
+            id="contrasena"
+            name="contrasena"
+            placeholder="Ingresa tu contraseña"
+            required
+          >
+          <button type="button" id="boton-ver-clave" aria-label="Mostrar contraseña">👁</button>
+        </div>
+      </div>
+
+      <div class="opciones">
+        <label class="recordar">
+          <input type="checkbox" id="recordarme" name="recordarme">
+          Recordarme
+        </label>
+        <a href="dashboard.html" id="enlace-ayuda">¿Necesitas ayuda?</a>
+      </div>
+
+      <button class="boton-ingresar" type="submit" id="boton-ingresar">
+        <span>INGRESAR AL PANEL</span>
+        <span>➜</span>
+      </button>
+
+      <p id="mensaje-estado" class="mensaje" role="status"></p>
+    </form>
+
+    <div class="pie-acceso">
+      El mejor transporte que podrás encontrar
+      <br>
+      <span>Tu seguridad es nuestro destino.</span>
+    </div>
+  </main>
+
+<script src="./js/acceso.js"></script>
+
+</body>
+</html>
